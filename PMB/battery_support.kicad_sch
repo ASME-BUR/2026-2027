@@ -2370,6 +2370,12 @@
 			(uuid "2f833b27-93f3-4bf5-b8ca-c9e7961d94af")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "U5")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "U5")
@@ -2448,6 +2454,12 @@
 			(uuid "7df29984-8da1-4a2b-9589-1e415b9e90a3")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "#PWR052")
@@ -2526,6 +2538,12 @@
 			(uuid "eff66fff-b58c-4074-8856-c9133b6471ad")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "#PWR040")
@@ -2604,6 +2622,12 @@
 			(uuid "a41a601a-031d-4ba3-8c4b-c8fde9e7e8de")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "#PWR043")
@@ -2721,6 +2745,12 @@
 			(uuid "38b3585c-cdb0-4b21-9613-b89be404e3be")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "Q6")
@@ -2802,6 +2832,12 @@
 			(uuid "67bb043e-bb61-43b2-b1ca-e9560e35bb4a")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "D14")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "D14")
@@ -2883,6 +2919,12 @@
 			(uuid "ae26c34e-19d5-4098-bcd1-82dd7adc17a9")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "R36")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "R36")
@@ -2962,6 +3004,12 @@
 			(uuid "88798cc6-430a-4d30-89da-20aee3f393d2")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "C19")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "C19")
@@ -3079,6 +3127,12 @@
 			(uuid "74953e56-10fb-4618-93d8-bb289f06806e")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "Q4")
@@ -3157,6 +3211,12 @@
 			(uuid "56c31bbf-65f8-4277-8360-db6deb8dbcc0")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "#PWR044")
@@ -3239,6 +3299,12 @@
 			(uuid "16a6eb12-ad15-483f-b460-324b035411fe")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "C5")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "C5")
@@ -3320,6 +3386,12 @@
 			(uuid "73c24dd0-7f6c-4eec-afd3-d86a0b7e3ef6")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "D13")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "D13")
@@ -3413,6 +3485,12 @@
 			(uuid "a4addd0c-9572-47ae-b08e-adc79fe553e6")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "U10")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "U10")
@@ -3491,6 +3569,12 @@
 			(uuid "097e6a31-d99d-4ab4-a20f-092487c0368f")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "#PWR053")
@@ -3573,6 +3657,12 @@
 			(uuid "44dc3567-ac7a-410e-b279-7af91f28bc34")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "C20")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "C20")
@@ -3651,6 +3741,12 @@
 			(uuid "e1327f93-d199-46fe-a233-fae9d3694ad2")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "#PWR039")
@@ -3729,6 +3825,12 @@
 			(uuid "173c50ef-d067-4a0c-b396-27b7522b8894")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "#PWR042")
@@ -3811,6 +3913,12 @@
 			(uuid "a5a8e99b-5fa0-4adc-b9a9-668597a42979")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "C4")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "C4")
@@ -3892,6 +4000,12 @@
 			(uuid "184b3e3c-735e-41c4-89a3-0f297d9d3fb4")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "C23")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "C23")
@@ -3970,6 +4084,12 @@
 			(uuid "00baedf4-5499-4390-8193-d52cc880a93a")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "#PWR041")
@@ -4086,6 +4206,12 @@
 			(uuid "b9fc4986-2f0a-4654-a4d3-33c5cf9e27e1")
 		)
 		(instances
+			(project "battery_support"
+				(path "/69dfc85d-8606-46e9-ac8c-8c02622bed04"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
 			(project "pmb"
 				(path "/9052daf7-d20a-416a-b88b-22acebd8e32a/8a6e79f4-2010-4ab0-8a02-aee6afa80ab1"
 					(reference "Q5")
@@ -4094,4 +4220,10 @@
 			)
 		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
